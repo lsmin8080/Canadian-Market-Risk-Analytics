@@ -1,0 +1,5 @@
+Scenario,Portfolio_Return,Portfolio_Loss_CAD,XIU_Shock,RY_Shock,TD_Shock,SU_Shock,CNR_Shock,XBB_Shock
+Canadian Recession,-0.1115,1115000.0,-0.15,-0.2,-0.2,-0.12,-0.12,0.04
+Oil Price Shock,-0.07100000000000001,710000.0000000001,-0.08,-0.06,-0.06,-0.3,-0.08,0.02
+Interest Rate Shock,-0.081,810000.0,-0.08,-0.1,-0.1,-0.05,-0.06,-0.08
+Severe Equity Selloff,-0.186,1860000.0,-0.25,-0.28,-0.28,-0.25,-0.22,0.03

@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+requests
+yfinance
+python-dotenv
+SQLAlchemy
+psycopg2-binary
+matplotlib
